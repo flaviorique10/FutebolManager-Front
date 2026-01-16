@@ -1,0 +1,17 @@
+<div class="login-container">
+  <div class="card">
+    <h1>Futebol Manager</h1>
+    <h3>Login</h3>
+
+    <div class="campo">
+      <label>Usuario</label>
+      <input type="text" placeholder="Digite seu usuario" [(ngModel)]="usuario"/>
+    </div>
+
+    <div class="campo">
+      <label>Senha</label>
+      <input type="password" placeholder="Digite sua senha" [(ngModel)]="senha"/>
+    </div>
+    <button (click)="fazerLogin()">Entrar no Sistema</button>
+  </div>
+</div>
